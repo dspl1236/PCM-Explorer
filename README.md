@@ -1,6 +1,15 @@
-<img src="docs/brand/logo.svg" width="112" align="right" alt="PCM-Explorer logo">
+<p align="center">
+  <img src="docs/brand/logo.svg" alt="PCM-Explorer" width="440">
+</p>
 
-# PCM Explorer
+<p align="center">
+  <img alt="read-only" src="https://img.shields.io/badge/mode-read--only-2563eb">
+  <img alt="filesystems" src="https://img.shields.io/badge/reads-QNX6%20%7C%20QNX4-38bdf8">
+  <img alt="units" src="https://img.shields.io/badge/units-PCM%203.1%20%7C%20MMI%203G%2B-6366f1">
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-7c8aa0">
+</p>
+
+---
 
 **Open a Porsche PCM or Audi MMI head unit — its drive, its firmware, its update discs,
 its persistence flash, and its user interface — on your desktop, read-only.**
