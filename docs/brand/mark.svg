@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="PCM-Explorer">
   <title>PCM-Explorer</title>
-  <line x1="137.50" y1="137.50" x2="184" y2="184" stroke="#2563eb" stroke-width="20" stroke-linecap="round"/>
-  <path d="M92.08,10.11 A78,78 0 0 1 153.42,45.52 L131.61,59.68 A52,52 0 0 0 90.72,36.07 Z" fill="#2563eb"/>
-  <path d="M157.50,52.59 A78,78 0 0 1 157.50,123.41 L134.33,111.61 A52,52 0 0 0 134.33,64.39 Z" fill="#3b82f6"/>
-  <path d="M153.42,130.48 A78,78 0 0 1 92.08,165.89 L90.72,139.93 A52,52 0 0 0 131.61,116.32 Z" fill="#4d94ff"/>
-  <path d="M83.92,165.89 A78,78 0 0 1 22.58,130.48 L44.39,116.32 A52,52 0 0 0 85.28,139.93 Z" fill="#38bdf8"/>
-  <path d="M18.50,123.41 A78,78 0 0 1 18.50,52.59 L41.67,64.39 A52,52 0 0 0 41.67,111.61 Z" fill="#0ea5e9"/>
-  <path d="M22.58,45.52 A78,78 0 0 1 83.92,10.11 L85.28,36.07 A52,52 0 0 0 44.39,59.68 Z" fill="#6366f1"/>
-  <circle cx="88" cy="88" r="48" fill="#0f172a"/>
-  <circle cx="88" cy="88" r="32" fill="none" stroke="#7dd3fc" stroke-width="4"/>
-  <circle cx="88" cy="88" r="19" fill="none" stroke="#7dd3fc" stroke-width="4"/>
-  <circle cx="88" cy="88" r="6" fill="#ffffff"/>
+  <g transform="translate(10,10)">
+  <line x1="112" y1="112" x2="160" y2="160" stroke="#2563eb" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="76" cy="76" r="54" fill="none" stroke="#2563eb" stroke-width="10"/>
+  <circle cx="76" cy="76" r="34" fill="none" stroke="#38bdf8" stroke-width="5"/>
+  <circle cx="76" cy="76" r="18" fill="none" stroke="#38bdf8" stroke-width="5"/>
+  <circle cx="76" cy="76" r="6" fill="#38bdf8"/>
+  </g>
 </svg>
