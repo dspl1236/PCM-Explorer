@@ -1,13 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 200" width="650" height="200" role="img" aria-label="PCM-Explorer">
-  <title>PCM-Explorer</title>
-  <defs><linearGradient id="wm" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>
-  <g transform="translate(10,10)">
-  <line x1="112" y1="112" x2="160" y2="160" stroke="#2563eb" stroke-width="16" stroke-linecap="round"/>
-  <circle cx="76" cy="76" r="54" fill="none" stroke="#2563eb" stroke-width="10"/>
-  <circle cx="76" cy="76" r="34" fill="none" stroke="#38bdf8" stroke-width="5"/>
-  <circle cx="76" cy="76" r="18" fill="none" stroke="#38bdf8" stroke-width="5"/>
-  <circle cx="76" cy="76" r="6" fill="#38bdf8"/>
-  </g>
-  <text x="220" y="104" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-2" fill="url(#wm)">Explorer</text>
-  <text x="224" y="154" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="400" letter-spacing="6" fill="#7c8aa0">PCM·MMI</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="PCM-Explorer logo">
+  <rect width="180" height="180" rx="28" fill="#131318"/>
+  <circle cx="77" cy="77" r="40" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <circle cx="77" cy="77" r="25" fill="none" stroke="#4d94ff" stroke-width="3"/>
+  <circle cx="77" cy="77" r="12" fill="none" stroke="#4d94ff" stroke-width="3"/>
+  <circle cx="77" cy="77" r="4" fill="#4d94ff"/>
+  <line x1="106" y1="106" x2="139" y2="139" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
 </svg>

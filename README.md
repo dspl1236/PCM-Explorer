@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/logo.svg" alt="PCM-Explorer" width="440">
+  <img src="docs/brand/banner.png" alt="PCM-Explorer" width="640">
 </p>
 
 <p align="center">
