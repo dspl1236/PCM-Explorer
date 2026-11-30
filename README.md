@@ -1,3 +1,5 @@
+<img src="docs/brand/logo.svg" width="112" align="right" alt="PCM-Explorer logo">
+
 # PCM Explorer
 
 **Open a Porsche PCM or Audi MMI head unit — its drive, its firmware, its update discs,
